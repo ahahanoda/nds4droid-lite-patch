@@ -1,1 +1,5 @@
 # nds4droid-lite-patch
+nds4droidを極限まで軽量化するプロジェクトです
+drasticがライセンスの関係で使えないのでnds4droid
+を改造しようと思いました
+# 本プロジェクトの制作はclaudeが全てやっています
